@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.
+1.Module 1:the archieture consists of a chatpage and then an ai agent which replies the the question of the user
 2.
 3.
-4.
-5.
+4.Module 1: in this we will use exponential backoff and then after 3 retries return error message. If it is invalid or crosses the guardrails then we directly return invalid message
+5.Module 1: the data is user's query and related context but not sensitive keys like API KEY which are in the .env file.
 6.
-7.
-8.
+7.Module 1:one answer costs 90 tokens and 1.8 sec to reply
+8.Module 1: built  Gemini api call setup. we were given test cases and boilerplate codes and then we planned and then requirement verification and clarification then execution plan then coding and then testing
