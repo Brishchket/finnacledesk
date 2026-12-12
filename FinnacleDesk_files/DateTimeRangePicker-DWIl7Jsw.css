@@ -1,2 +1,0 @@
-/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
-.rdp-range_start.rdp-range_end:after{background-color:#0000}.rdp-range_end:first-of-type:after{border-top-left-radius:var(--radius-full);border-bottom-left-radius:var(--radius-full)}.rdp-range_start:last-of-type:after,.rdp-range_end:last-of-type{border-top-right-radius:var(--radius-full);border-bottom-right-radius:var(--radius-full)}.rdp-range_start:after,.rdp-range_end:after{z-index:-1}.rdp-range_start.rdp-today,.rdp-range_end.rdp-today{background:0 0}
