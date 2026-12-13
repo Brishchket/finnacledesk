@@ -35,11 +35,13 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.Module 1:the archieture consists of a chatpage and then an ai agent which replies the the question of the user
+1.Module 1:the archieture consists of a chatpage and then an ai agent which replies the the question of the user. 
+Modue 3a : the archieture consists of an  mcp client and server first the request goes to the mcp client and then the mcp server computes the tool and then returns the answer
 2.Module 2: we know that the AI answer is right by verifying the citation whether they are correct or not 
-3.
+3.Module 3a: the agent is not allowed to input the user data and access the databases directly, it can only do 4 calls at max for computing and not more than that
 4.Module 1: in this we will use exponential backoff and then after 3 retries return error message. If it is invalid or crosses the guardrails then we directly return invalid message
-5.Module 1: the data is user's query and related context but not sensitive keys like API KEY which are in the .env file.
+5.Module 1: the data is user's query and related context but not sensitive keys like API KEY which are in the .env file. Module 3a: the data that goes in the agent is the metadata through which agent_id is taken and it should.
 6.Module 2: we used dictnary and array we used top k similarity algorithm based on cosine similarity.
 7.Module 1:one answer costs 90 tokens and 1.8 sec to reply
 8.Module 1: built  Gemini api call setup. we were given test cases and boilerplate codes and then we planned and then requirement verification and clarification then execution plan then coding and then testing. Module 2: we built RAG pipeline to give the context of the system to the Gemini so that it gives correct answers as per our requirements and context.
+Module 3a: we built the mcp and tools for the agent so that it can answer user specific questions like "what is my meal limit?". we built two tools for the MCP. The user first queries the ai agent and ai agent on the basis of query decides which tool to use and then MCP server computes and sends the result to the ai agent and then the result is send to the user.
