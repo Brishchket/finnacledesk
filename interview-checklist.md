@@ -39,13 +39,20 @@ For each question, write two or three sentences in your own words, with one real
 Modue 3a : the archieture consists of an  mcp client and server first the request goes to the mcp client and then the mcp server computes the tool and then returns the answer.
 Module 3b: the architure consists of guardrail before the agent loop and langsmith for tracing and handling the ai loop.
 2.Module 2: we know that the AI answer is right by verifying the citation whether they are correct or not 
-3.Module 3a: the agent is not allowed to input the user data and access the databases directly, it can only do 4 calls at max for computing and not more than that
+3.Module 3a: the agent is not allowed to input the user data and access the databases directly, it can only do 4 calls at max for computing and not more than that.
+Module 4:The agent is not allowed to approve the claims. It is implemented by doc strings and the functions so that no prompt injections can override it.
 Module 3b: the agent is not allowed to make more than 4 ai calls. it is enforced with langsmith in agent.py.
 4.Module 1: in this we will use exponential backoff and then after 3 retries return error message. If it is invalid or crosses the guardrails then we directly return invalid message
 5.Module 1: the data is user's query and related context but not sensitive keys like API KEY which are in the .env file. Module 3a: the data that goes in the agent is the metadata through which agent_id is taken and it should.
 6.Module 2: we used dictnary and array we used top k similarity algorithm based on cosine similarity.
 Module 3b: we used graph data structure and it is used for maintaing the agent calls so that we can implement our guardrails.
-7.Module 1:one answer costs 90 tokens and 1.8 sec to reply
+Module 4: we used set data structure and it is used so that we can detect the duplicate claim detection.
+7.Module 1:one answer costs 90 tokens and 1.8 sec to reply.
+Moduel 2:one answer costed 1975 tokens and 16.2 sec to reply.
+Module 3a: it will cost nothing as only tools are being called.
+Module 3b: it needs 3 to 4 calls becaue it goes in loop to evaluate our query it requires to process the user's goal/task.
+Module 4:one answer costed 1622 tokens and 1.2 sec to reply. 
 8.Module 1: built  Gemini api call setup. we were given test cases and boilerplate codes and then we planned and then requirement verification and clarification then execution plan then coding and then testing. Module 2: we built RAG pipeline to give the context of the system to the Gemini so that it gives correct answers as per our requirements and context.
 Module 3a: we built the mcp and tools for the agent so that it can answer user specific questions like "what is my meal limit?". we built two tools for the MCP. The user first queries the ai agent and ai agent on the basis of query decides which tool to use and then MCP server computes and sends the result to the ai agent and then the result is send to the user.
 Module 3b: we built guardrail that checks staff IDs before any AI call. we worked by making different tools and ai agent returing the output. 
+Module 4: we built how to decide the claim and file the claim. we built it by using ai to get the data from the bill and return to us then we verify on the basis of different rule and approve/reject the claim and then we send the result to ai which then frames the NLP response which we return to the user.
