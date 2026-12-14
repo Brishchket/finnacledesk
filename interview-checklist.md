@@ -40,12 +40,14 @@ Modue 3a : the archieture consists of an  mcp client and server first the reques
 Module 3b: the architure consists of guardrail before the agent loop and langsmith for tracing and handling the ai loop.
 2.Module 2: we know that the AI answer is right by verifying the citation whether they are correct or not 
 3.Module 3a: the agent is not allowed to input the user data and access the databases directly, it can only do 4 calls at max for computing and not more than that.
+Module 5: the agent is not allowed to do create valid approval links it is enforced by using secret key.
 Module 4:The agent is not allowed to approve the claims. It is implemented by doc strings and the functions so that no prompt injections can override it.
 Module 3b: the agent is not allowed to make more than 4 ai calls. it is enforced with langsmith in agent.py.
 4.Module 1: in this we will use exponential backoff and then after 3 retries return error message. If it is invalid or crosses the guardrails then we directly return invalid message
 5.Module 1: the data is user's query and related context but not sensitive keys like API KEY which are in the .env file. Module 3a: the data that goes in the agent is the metadata through which agent_id is taken and it should.
 6.Module 2: we used dictnary and array we used top k similarity algorithm based on cosine similarity.
 Module 3b: we used graph data structure and it is used for maintaing the agent calls so that we can implement our guardrails.
+Module 5: we used tuple to return the token.
 Module 4: we used set data structure and it is used so that we can detect the duplicate claim detection.
 7.Module 1:one answer costs 90 tokens and 1.8 sec to reply.
 Moduel 2:one answer costed 1975 tokens and 16.2 sec to reply.
